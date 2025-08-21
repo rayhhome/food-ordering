@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <title>Jimmy's Diner</title>
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Smythe&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Jimmy's Diner</h1>
+        <h2>The best burgers and pizzas in town.</h2>
+    </header>
+    <main>
+        <section id="menu" class="menu"></section>
+
+        <section id="order" class="order hidden">
+            <h2 class="order-title">Your order</h2>
+            <div id="cart" class="cart"></div>
+            <hr>
+            <div id="item-total" class="cart-item">
+                <span class="price-label">Total price:</span>
+                <span id="total-price-value" class="price-value">$0.00</span>
+            </div>
+            <button id="order-button" class="order-button">Complete order</button>
+        </section>
+
+        <div id="message" class="message hidden">
+            <p id="message-text" class="message-text">Thanks, <span id="message-name"></span>! Your order is on its way!
+            </p>
+            <button id="new-order-button" class="new-order-button">New Order</button>
+        </div>
+
+    </main>
+
+    <div id="modal" class="modal hidden">
+        <form id="modal-form" class="modal-form">
+            <h3 class="modal-title">Enter card details</h3>
+            <input type="text" id="name" class="modal-input" placeholder="Enter your name" aria-required="true"
+                aria-label="Name" required>
+            <input type="number" id="card-number" class="modal-input" placeholder="Enter card number"
+                aria-required="true" aria-label="Card Number" required>
+            <input type="number" id="card-cvv" class="modal-input" placeholder="Enter CVV" aria-required="true"
+                aria-label="CVV" min="100" max="999" required>
+            <button id="submit-button" class="submit-button" type="submit">Pay</button>
+        </form>
+    </div>
+
+    <script type="module" src="./src/index.js"></script>
+</body>
+
+</html>
